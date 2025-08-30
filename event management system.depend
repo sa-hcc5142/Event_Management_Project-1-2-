@@ -1,0 +1,7 @@
+# depslib dependency file v1.0
+1695635164 source:c:\users\sumaiya\desktop\ssd\main.cpp
+	<bits/stdc++.h>
+	<iostream>
+	<vector>
+	<string>
+
